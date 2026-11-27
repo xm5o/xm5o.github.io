@@ -1,5 +1,12 @@
 [
   {
+    "id": "808cec82-07e1-4edf-9817-ffc421343a56",
+    "createdAt": "2026-11-27T04:06:10.627Z",
+    "baseCommit": "07b663590f8494daa766a96017cfa20c9e9d9f7c",
+    "label": "Automatic pre-publish backup",
+    "undoneAt": null
+  },
+  {
     "id": "20c99c9b-33cd-4ee9-9f45-84fed7923e56",
     "createdAt": "2026-10-29T08:59:10.186Z",
     "baseCommit": "9c920acac6d95128ed61333aa67d8c330d36e134",

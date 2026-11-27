@@ -1,5 +1,11 @@
 [
   {
+    "id": "0a199fd4-531d-4cd1-821e-e102defaa81b",
+    "action": "publish",
+    "detail": "settings, pfp.jpg, site-favicon.jpg",
+    "at": "2026-11-27T04:06:10.857Z"
+  },
+  {
     "id": "280d38ec-4da2-4884-b0e1-32c9f40daf1d",
     "action": "publish",
     "detail": "pfp.jpg",
