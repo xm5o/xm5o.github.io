@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-29T08:59:39.487Z",
+  "generatedAt": "2026-11-27T04:06:40.570Z",
   "assets": {
     "assets/pfp.jpg": {
       "source": "assets/pfp.jpg",
-      "sha256": "f82a4ca570cd2767f6fe4d5a09ab0235ecb251b546130c5cb1a5b2ad351ce3e5",
+      "sha256": "97a70facc10938aa49d32a469bb6e854a6e93e87f03dd9672d85462e5eb5be3a",
       "width": 720,
       "height": 720,
       "webp": [
@@ -12,19 +12,19 @@
           "width": 256,
           "height": 256,
           "path": "/assets/optimized/pfp-256.webp",
-          "bytes": 6954
+          "bytes": 4352
         },
         {
           "width": 512,
           "height": 512,
           "path": "/assets/optimized/pfp-512.webp",
-          "bytes": 14428
+          "bytes": 9614
         },
         {
           "width": 720,
           "height": 720,
           "path": "/assets/optimized/pfp-720.webp",
-          "bytes": 21266
+          "bytes": 14360
         }
       ],
       "avif": [
@@ -32,25 +32,25 @@
           "width": 256,
           "height": 256,
           "path": "/assets/optimized/pfp-256.avif",
-          "bytes": 5033
+          "bytes": 3093
         },
         {
           "width": 512,
           "height": 512,
           "path": "/assets/optimized/pfp-512.avif",
-          "bytes": 8928
+          "bytes": 5860
         },
         {
           "width": 720,
           "height": 720,
           "path": "/assets/optimized/pfp-720.avif",
-          "bytes": 12040
+          "bytes": 7992
         }
       ]
     },
     "assets/site-favicon.jpg": {
       "source": "assets/site-favicon.jpg",
-      "sha256": "111204935c34c7c0cc7452bfe1a40417147a2a61659a084f427ed027d0837646",
+      "sha256": "9f486e96588d80fd94af6b8fb99aab66a1960824f2575a78ce1bb1096bdb26d7",
       "width": 512,
       "height": 512,
       "webp": [
@@ -58,25 +58,25 @@
           "width": 64,
           "height": 64,
           "path": "/assets/optimized/site-favicon-64.webp",
-          "bytes": 1134
+          "bytes": 686
         },
         {
           "width": 128,
           "height": 128,
           "path": "/assets/optimized/site-favicon-128.webp",
-          "bytes": 2980
+          "bytes": 1744
         },
         {
           "width": 256,
           "height": 256,
           "path": "/assets/optimized/site-favicon-256.webp",
-          "bytes": 6946
+          "bytes": 4376
         },
         {
           "width": 512,
           "height": 512,
           "path": "/assets/optimized/site-favicon-512.webp",
-          "bytes": 14470
+          "bytes": 10042
         }
       ],
       "avif": [
@@ -84,25 +84,25 @@
           "width": 64,
           "height": 64,
           "path": "/assets/optimized/site-favicon-64.avif",
-          "bytes": 1146
+          "bytes": 768
         },
         {
           "width": 128,
           "height": 128,
           "path": "/assets/optimized/site-favicon-128.avif",
-          "bytes": 2490
+          "bytes": 1480
         },
         {
           "width": 256,
           "height": 256,
           "path": "/assets/optimized/site-favicon-256.avif",
-          "bytes": 4979
+          "bytes": 3103
         },
         {
           "width": 512,
           "height": 512,
           "path": "/assets/optimized/site-favicon-512.avif",
-          "bytes": 9076
+          "bytes": 6042
         }
       ]
     },
