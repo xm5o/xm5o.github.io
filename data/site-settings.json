@@ -7,7 +7,7 @@
   "commissionTotal": 6,
   "commissionUsed": 0,
   "backgroundEnabled": false,
-  "bannerEnabled": false,
+  "bannerEnabled": true,
   "faviconEnabled": true,
   "themeMode": "auto",
   "mainColor": "#ffffff",
@@ -18,5 +18,5 @@
   "maintenanceTitleAr": "تحت الصيانة",
   "maintenanceMessage": "The site is being updated right now. Coming back Soon!",
   "maintenanceMessageAr": "الموقع حاليا تحت الصيانة. شيك بعدين!",
-  "updatedAt": "2026-11-27T04:06:10.857Z"
+  "updatedAt": "2026-12-22T11:06:00.542Z"
 }
